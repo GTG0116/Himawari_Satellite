@@ -1,0 +1,25 @@
+{
+  "generated": "2026-12-11T22:42:28Z",
+  "sectors": [
+    {
+      "id": "SH0727",
+      "safe_id": "SH0727",
+      "name": "Seven",
+      "basin": "SH",
+      "basin_name": "Southern Hemisphere",
+      "classification": "TS",
+      "classification_label": "Tropical Storm",
+      "wind_kt": 35,
+      "wind_mph": 40,
+      "pressure_mb": 0,
+      "lat": -7.7,
+      "lon": 188.9,
+      "bounds": [
+        180.9,
+        196.9,
+        -15.7,
+        0.2999999999999998
+      ]
+    }
+  ]
+}
