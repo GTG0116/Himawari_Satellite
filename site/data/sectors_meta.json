@@ -1,0 +1,25 @@
+{
+  "generated": "2026-12-06T04:52:55Z",
+  "sectors": [
+    {
+      "id": "SH0527",
+      "safe_id": "SH0527",
+      "name": "Bertrand",
+      "basin": "SH",
+      "basin_name": "Southern Hemisphere",
+      "classification": "TY",
+      "classification_label": "Typhoon (Category 2)",
+      "wind_kt": 85,
+      "wind_mph": 98,
+      "pressure_mb": 971,
+      "lat": -5.2,
+      "lon": 85.5,
+      "bounds": [
+        80,
+        93.5,
+        -13.2,
+        2.8
+      ]
+    }
+  ]
+}
